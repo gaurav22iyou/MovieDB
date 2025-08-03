@@ -1,0 +1,209 @@
+.movieDetail {
+    padding: 2rem 4rem;
+    background-color: #0d0d0d;
+    color: #ffffff;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.movieDetailTitle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* gap: 2rem; */
+    /* line-height:190px; */
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+
+
+.movieDetailTitle img {
+    width: 90vw;
+    height: 70vh;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.movieDetailTitle h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    flex-basis: 100%;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.movieDetailTitle hr {
+
+    width: 90vw;
+    height: 1px;
+
+}
+
+
+.movieDetailTitle p {
+    max-width: 100vw;
+    font-size: 1rem;
+    color: #cccccc;
+    line-height: 3;
+}
+
+
+h3 {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+}
+
+.cast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+    font-family: "Poppins", sans-serif;
+}
+
+.castImg {
+    text-align: center;
+    /* background-color: #1a1a1a; */
+    border-radius: 12px;
+    /* padding: 0.5rem; */
+    transition: transform 0.3s ease;
+}
+
+.castImg:hover {
+    transform: scale(1.05);
+}
+
+.castImg img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+}
+
+.castImg p {
+    font-size: 0.95rem;
+    color: #f2f2f2;
+}
+
+.movieDetail button {
+    margin-top: 7vh;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    margin-bottom: 8vh;
+    margin-left: auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    color: #0d0d0d;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+
+.movieDetail button:hover {
+    color: #0d0d0d;
+    font-weight: bold;
+}
+
+.movieDetail button:active {
+    color: #0d0d0d;
+    font-weight: bold;
+
+}
+
+@media (max-width: 1024px) {
+    .movieDetail {
+        padding: 2rem;
+    }
+
+    .movieDetailTitle img {
+        height: 60vh;
+    }
+
+    .movieDetailTitle h2 {
+        font-size: 2rem;
+    }
+
+    .movieDetailTitle p {
+        font-size: 0.95rem;
+        line-height: 2.5;
+    }
+
+    .movieDetail button {
+        font-size: 14px;
+        padding: 8px 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .movieDetail {
+        padding: 1.5rem;
+    }
+
+    .movieDetailTitle img {
+        width: 100%;
+        height: auto;
+    }
+
+    .movieDetailTitle h2 {
+        font-size: 1.7rem;
+    }
+
+    .movieDetailTitle p {
+        font-size: 0.9rem;
+        line-height: 2.2;
+    }
+
+    .movieDetail button {
+        font-size: 13px;
+        margin-left: 0;
+        align-self: flex-end;
+    }
+
+    .cast-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 1rem;
+    }
+
+    .castImg img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .movieDetail {
+        padding: 1rem;
+    }
+
+    .movieDetailTitle h2 {
+        font-size: 1.4rem;
+    }
+
+    .movieDetailTitle p {
+        font-size: 0.85rem;
+        line-height: 2;
+    }
+
+    .movieDetail button {
+        font-size: 12px;
+        padding: 7px 15px;
+        margin-top: 5vh;
+    }
+
+    .castImg img {
+        height: 160px;
+    }
+
+    .castImg p {
+        font-size: 0.85rem;
+    }
+}

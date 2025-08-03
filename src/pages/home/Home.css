@@ -1,0 +1,157 @@
+.home {
+  padding: 7rem 5rem;
+  background-color: #0d0d0d;
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+
+overlayImg img {}
+
+
+.overlayHome {
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 40vh;
+  /* background: linear-gradient(rgb(0, 0, 0), transparent); */
+  color: #fff;
+  /* padding: 10px; */
+  padding-left: 40px;
+  font-family: "Gravitas One", serif;
+  font-weight: bolder;
+  font-size: 4.5rem;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  line-break: 45px;
+  word-spacing: 2.5px;
+}
+
+.overlayHome p {
+  font-size: 1.5rem;
+  color: rgb(128, 128, 128);
+  background-color: rgba(128, 128, 128, 0.169);
+  padding: 20px 20px;
+  margin-top: 5px;
+  width: 70%;
+  border-radius: 15px;
+
+}
+
+.home h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 45px;
+  font-weight: 500;
+  padding-top: 15px;
+  padding-bottom: 65px;
+
+}
+
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  /* gap: 2rem; */
+  /* display: flex; */
+  overflow-x: auto;
+  gap: 2.5rem;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 5rem;
+}
+
+.streamNow {
+  margin-left: 3.5rem;
+  width: 25.5rem;
+  height: 7vh;
+  background-color: red;
+  border-radius: 21px;
+  font-size: 18px;
+  font-weight: 500;
+  /* letter-spacing: 0.2px; */
+  line-height: normal;
+  align-content: center;
+  margin-top: 4rem;
+  font-family: "Poppins", sans-serif;
+  color: #fdfcfc;
+  box-shadow: 1px 1px 7px grey;
+
+}
+
+@media (max-width: 1024px) {
+  .home {
+    padding: 5rem 3rem;
+  }
+
+  .overlayHome {
+    font-size: 3.5rem;
+    padding-left: 25px;
+  }
+
+  .overlayHome p {
+    font-size: 1.2rem;
+    width: 80%;
+  }
+
+  .streamNow {
+    width: 20rem;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    padding: 4rem 2rem;
+  }
+
+  .overlayHome {
+    font-size: 2.5rem;
+    padding-left: 20px;
+    top: 35vh;
+  }
+
+  .overlayHome p {
+    font-size: 1rem;
+    padding: 15px;
+    width: 90%;
+  }
+
+  .streamNow {
+    width: 90%;
+    margin-left: 0;
+    font-size: 15px;
+    height: 6vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    padding: 3rem 1rem;
+  }
+
+  .overlayHome {
+    font-size: 1.8rem;
+    padding-left: 15px;
+    top: 30vh;
+  }
+
+  .overlayHome p {
+    font-size: 0.9rem;
+    padding: 12px;
+    width: 95%;
+  }
+
+  .streamNow {
+    width: 100%;
+    font-size: 14px;
+    height: 5.5vh;
+    margin-top: 2.5rem;
+  }
+
+  .home h2 {
+    font-size: 28px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+  }
+}

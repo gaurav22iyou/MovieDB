@@ -1,0 +1,18 @@
+.searchResult {
+    padding: 2rem 4rem;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+}
+
+.searchResult h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
