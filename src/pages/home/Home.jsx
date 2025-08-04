@@ -29,7 +29,7 @@ const Home = () => {
     return (
         <>
             <div className='overlayImg'>
-                <img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/c6/33/d4/c633d481-59cc-fbda-9940-5609dd9b94d3/0adec9b-17f5-448b-aeb3-7d4a24758138.png/2400x1350sr.webp" style={{ width: "100vw", height: "120vh", filter: "  brightness(65%)" }} alt="" />
+                <img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/c6/33/d4/c633d481-59cc-fbda-9940-5609dd9b94d3/0adec9b-17f5-448b-aeb3-7d4a24758138.png/2400x1350sr.webp"  alt="" />
                 <div className="overlayHome">
                     <h1>Movie DB</h1>
                     <p>Enhance Your Vision with a Broader Spectrum</p>

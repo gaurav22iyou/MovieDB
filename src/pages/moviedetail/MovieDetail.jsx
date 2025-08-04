@@ -2,6 +2,9 @@ import { useNavigate, useParams } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import axios from 'axios';
 import './MovieDetail.css';
+import { MdOutlinePlaylistAdd } from "react-icons/md";
+import { SlPlaylist } from "react-icons/sl";
+
 
 const MovieDetail = () => {
   const { id } = useParams();
@@ -10,7 +13,7 @@ const MovieDetail = () => {
 
   const navigate = useNavigate();
   const API_KEY = "c45a857c193f6302f2b5061c3b85e743";
-  const IMAGE_URL = "https://image.tmdb.org/t/p/w500";
+  const IMAGE_URL = "https://image.tmdb.org/t/p/original";
 
   useEffect(() => {
     axios
@@ -25,27 +28,38 @@ const MovieDetail = () => {
   }, [id]);
 
   return (
-    <div className='movieDetail'>
-      <div className='movieDetailTitle'>
+    <div className="movieDetail">
+      <div className="movieDetailTitle">
         <h2>{movie.title}</h2>
-        <img src={`${IMAGE_URL}${movie.backdrop_path}`} alt={movie.title} />
+         <br />
 
-        <h3>Movie: {movie.title}</h3>
-        <p>Ratings: ⭐ {movie.vote_average}</p>
+        <div className="backdrop-container">
+          <img
+            src={`${IMAGE_URL}${movie.backdrop_path}`}
+            alt={movie.title}
+            className="backdrop-image"
+          />
+         
+          <div className="backdrop-overlay">
+            <button> Add To Playlist &nbsp;<MdOutlinePlaylistAdd /></button>
+            <button>View Playlist &nbsp;<SlPlaylist /></button>
+          </div>
+        </div>
+        <br /><br />
+
+
         <p>Overview: {movie.overview}</p>
         <p>Release Date: {movie.release_date}</p>
         <p>Runtime: {movie.runtime} minutes</p>
 
-
         <div className="genre-list">
-          <p>Movie Genere :</p>
+          <p>Movie Genre:</p>
           {movie.genres && movie.genres.map(genre => (
             <span key={genre.id} className="genre-item">
               {genre.name.split(" ").join(",")},
             </span>
           ))}
         </div>
-
         <br /><br />
         <hr />
       </div>
@@ -53,7 +67,7 @@ const MovieDetail = () => {
       <h3>Top Cast</h3>
       <div className="cast-grid">
         {cast.map(actor => (
-          <div className='castImg' key={actor.id}>
+          <div className="castImg" key={actor.id}>
             <img src={`${IMAGE_URL}${actor.profile_path}`} alt={actor.name} />
             <p>Actor Name: {actor.name}</p>
             <p>Character: {actor.character}</p>
@@ -61,7 +75,7 @@ const MovieDetail = () => {
         ))}
       </div>
 
-      <button onClick={() => navigate('/')}>Back To Home</button>
+      <button className='backToHome' onClick={() => navigate('/')}>Back To Home</button>
     </div>
   );
 };
