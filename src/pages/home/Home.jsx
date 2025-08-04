@@ -4,7 +4,7 @@ import Pagination from '../../components/pagination/Pagination';
 import MovieCard from '../../components/moviecard/MovieCard';
 import { MdOutlinePlayCircle } from "react-icons/md";
 
-import './home.css'
+import './Home.css'
 import { Navigate, useNavigate } from 'react-router-dom';
 
 
